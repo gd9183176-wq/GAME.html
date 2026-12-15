@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Zone</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #080818;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #101027;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00f7ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f7ff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 8%;
+    background: linear-gradient(120deg, #080818, #19194a);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00f7ff;
+}
+
+.hero p {
+    color: #cccccc;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #00eaff;
+    color: #080818;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.08);
+}
+
+.game-img {
+    font-size: 180px;
+    filter: drop-shadow(0 0 30px #00eaff);
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.games {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.games h2 {
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #00f7ff;
+}
+
+.game-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #171733;
+    padding: 35px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    border: 1px solid #292952;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00eaff55;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+.card p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: #00f7ff;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101027;
+    color: #aaa;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .game-img {
+        font-size: 120px;
+        margin-top: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎮 GAME ZONE</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>WELCOME TO <span>GAME ZONE</span></h1>
+
+        <p>
+            Enter the world of gaming! Play exciting games,
+            challenge your friends and become the ultimate
+            gaming champion.
+        </p>
+
+        <a href="#games" class="btn">PLAY NOW 🚀</a>
+    </div>
+
+    <div class="game-img">🎮</div>
+
+</section>
+
+<section class="games" id="games">
+
+    <h2>🔥 POPULAR GAMES</h2>
+
+    <div class="game-container">
+
+        <div class="card">
+            <div style="font-size:60px;">🏎️</div>
+            <h3>Car Racing</h3>
+            <p>Experience the ultimate racing challenge.</p>
+            <a href="#">Play Game →</a>
+        </div>
+
+        <div class="card">
+            <div style="font-size:60px;">⚔️</div>
+            <h3>Battle Game</h3>
+            <p>Fight your enemies and win the battle.</p>
+            <a href="#">Play Game →</a>
+        </div>
+
+        <div class="card">
+            <div style="font-size:60px;">🧩</div>
+            <h3>Puzzle Game</h3>
+            <p>Test your brain with exciting puzzles.</p>
+            <a href="#">Play Game →</a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Game Zone | All Rights Reserved
+</footer>
+
+</body>
+</html>
